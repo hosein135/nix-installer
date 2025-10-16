@@ -1,7 +1,3 @@
-sudo mv /etc/bash.bashrc.backup-before-nix /etc/bash.bashrc.backup-before-nix.old
-sudo cp /etc/bash.bashrc /etc/bash.bashrc.backup-before-nix
-sudo mv /etc/zsh/zshrc.backup-before-nix /etc/zsh/zshrc.backup-before-nix.old
-sudo cp /etc/zsh/zshrc /etc/zsh/zshrc.backup-before-nix
 sudo rm /etc/zshrc.backup-before-nix
 sudo rm /etc/bashrc.backup-before-nix
 sudo rm /etc/bash.bashrc.backup-before-nix
